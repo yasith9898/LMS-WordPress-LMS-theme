@@ -1,0 +1,2689 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: eduvalt\n"
+"POT-Creation-Date: 2025-07-12 12:25+0600\n"
+"PO-Revision-Date: 2023-08-01 23:16+0600\n"
+"Last-Translator: \n"
+"Language-Team: johanspond\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_n;_x;_nx;_ex;esc_attr__;esc_attr_e;esc_attr_x;"
+"esc_html__;esc_html_e;esc_html_x\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: 404.php:16 inc/kirki-customizer.php:1397
+msgid "404"
+msgstr ""
+
+#: 404.php:17 inc/kirki-customizer.php:1406
+msgid "Sorry, the page you are looking for could not be found"
+msgstr ""
+
+#: 404.php:18
+msgid "Back to home"
+msgstr ""
+
+#: comments.php:26
+msgid " Comments"
+msgstr ""
+
+#: comments.php:26
+msgid " Comment "
+msgstr ""
+
+#: comments.php:50
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:53
+msgid "&larr; Older "
+msgstr ""
+
+#: comments.php:56
+msgid "Newer &rarr;"
+msgstr ""
+
+#: comments.php:81
+msgid "Enter Name"
+msgstr ""
+
+#: comments.php:82
+msgid "Enter Email"
+msgstr ""
+
+#: comments.php:83
+msgid "Enter Website"
+msgstr ""
+
+#: comments.php:96
+msgid "Enter Your Comment"
+msgstr ""
+
+#: comments.php:100 comments.php:119
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:105
+msgid "You must be"
+msgstr ""
+
+#: comments.php:105
+msgid "logged in"
+msgstr ""
+
+#: comments.php:105
+msgid "to post a comment."
+msgstr ""
+
+#: comments.php:111
+msgid "Logged in as"
+msgstr ""
+
+#: comments.php:111
+msgid "Log out of this account"
+msgstr ""
+
+#: comments.php:111
+msgid "Log out?"
+msgstr ""
+
+#: comments.php:116
+msgid "Leave a Reply"
+msgstr ""
+
+#: comments.php:117 woocommerce/single-product-reviews.php:77
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: comments.php:118
+msgid "Cancel reply"
+msgstr ""
+
+#: functions.php:48
+msgid "Main Menu"
+msgstr ""
+
+#: functions.php:49
+msgid "Categories Menu"
+msgstr ""
+
+#: functions.php:50
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:268 tutor/dashboard/question-answer/answers.php:104
+#: tutor/single/lesson/comments-loop.php:38
+#: tutor/single/lesson/comments-loop.php:88
+msgid "Reply"
+msgstr ""
+
+#: functions.php:293
+msgid "Search here"
+msgstr ""
+
+#: functions.php:345 tutor/single-course.php:20
+msgid "Course Info"
+msgstr ""
+
+#: functions.php:349 tutor/single-course.php:24
+msgid "Curriculam"
+msgstr ""
+
+#: functions.php:353 tutor/single-course.php:28
+#: woocommerce/single-product-reviews.php:37
+msgid "Reviews"
+msgstr ""
+
+#: functions.php:357 tutor/single-course.php:32
+msgid "Announcements"
+msgstr ""
+
+#: inc/add_plugin.php:27
+msgid "Eduvalt Master"
+msgstr ""
+
+#: inc/add_plugin.php:33
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: inc/add_plugin.php:38
+msgid "Tutor LMS"
+msgstr ""
+
+#: inc/add_plugin.php:43
+msgid "Advanced Custom Fields"
+msgstr ""
+
+#: inc/add_plugin.php:48
+msgid "The Events Calendar"
+msgstr ""
+
+#: inc/add_plugin.php:53
+msgid "WP Classic Editor"
+msgstr ""
+
+#: inc/add_plugin.php:58
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/add_plugin.php:63
+msgid "One Click Demo Import"
+msgstr ""
+
+#: inc/add_plugin.php:68
+msgid "Mailchimp For WP"
+msgstr ""
+
+#: inc/add_plugin.php:73
+msgid "Kirki Customizer Framework"
+msgstr ""
+
+#: inc/add_plugin.php:78
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: inc/add_plugin.php:83
+msgid "Woocommerce"
+msgstr ""
+
+#: inc/add_plugin.php:88
+msgid "TI WooCommerce Wishlist"
+msgstr ""
+
+#: inc/add_plugin.php:93
+msgid "WPC Smart Quick View for WooCommerce"
+msgstr ""
+
+#: inc/add_plugin.php:110 inc/class-tgm-plugin-activation.php:97
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/add_plugin.php:111 inc/class-tgm-plugin-activation.php:98
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/add_plugin.php:112 inc/class-tgm-plugin-activation.php:100
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/add_plugin.php:113 inc/class-tgm-plugin-activation.php:102
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/add_plugin.php:114 inc/class-tgm-plugin-activation.php:103
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/add_plugin.php:160 inc/class-tgm-plugin-activation.php:155
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/add_plugin.php:161 inc/class-tgm-plugin-activation.php:157
+#: inc/class-tgm-plugin-activation.php:2478
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/add_plugin.php:162 inc/class-tgm-plugin-activation.php:158
+#: inc/class-tgm-plugin-activation.php:2271
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/add_plugin.php:163 inc/class-tgm-plugin-activation.php:160
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/add_plugin.php:164 inc/class-tgm-plugin-activation.php:162
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/add_plugin.php:165 inc/class-tgm-plugin-activation.php:164
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/add_plugin.php:166 inc/class-tgm-plugin-activation.php:165
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/add_plugin.php:167 inc/class-tgm-plugin-activation.php:166
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/add_plugin.php:168 inc/class-tgm-plugin-activation.php:167
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/class-navwalker.php:366
+msgid "Home"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:156
+#: inc/class-tgm-plugin-activation.php:511
+#: inc/class-tgm-plugin-activation.php:1852
+#: inc/class-tgm-plugin-activation.php:2899
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:291
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:292
+msgid "Update Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:603
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:603
+#: inc/class-tgm-plugin-activation.php:606
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:606
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:764
+#: inc/class-tgm-plugin-activation.php:2267
+msgid "and"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1332
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1592
+msgid "Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1595
+msgid "Recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1611
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1614
+msgid "External Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1617
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1634
+msgid "Not Installed"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1638
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1640
+msgid "Active"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1646
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1649
+msgid "Requires Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1652
+msgid "Update recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1661
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1707
+#, php-format
+msgid "All <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1711
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1715
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1719
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1801
+msgid "unknown"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1809
+msgid "Installed version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1817
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1829
+msgid "Available version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1852
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1866
+msgid "Plugin"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1867
+msgid "Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1868
+msgid "Type"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1872
+msgid "Version"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1873
+msgid "Status"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1922
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1927
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1933
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2003
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2036
+msgid "Install"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2042
+#: tutor/dashboard/announcements/update.php:63
+msgid "Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2045
+msgid "Activate"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2076
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2078
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2119
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2121
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2227
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2253
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2477
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2817
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2820
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2822
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2826
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2828
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2829
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2831
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2834
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2836
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2837
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2839
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:26 inc/common/eduvalt-breadcrumb.php:30
+#: inc/kirki-customizer.php:1196
+msgid "Blog"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:43
+msgid "Event Details"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:47
+msgid "Search Results for : "
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:50
+msgid "Page not Found"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:53
+msgid "Our Shop"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:56 tutor/archive-course-init.php:133
+#: tutor/dashboard/announcements.php:91 tutor/dashboard/assignments.php:40
+#: tutor/dashboard/elements/filters.php:26 tutor/public-profile.php:129
+#: tutor/public-profile.php:194
+msgid "Courses"
+msgstr ""
+
+#: inc/common/eduvalt-breadcrumb.php:78
+msgid "Product Single"
+msgstr ""
+
+#: inc/common/eduvalt-scripts.php:71
+msgid "on"
+msgstr ""
+
+#: inc/common/eduvalt-widgets.php:16
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/common/eduvalt-widgets.php:30
+#, php-format
+msgid "Footer widget no. %1$s"
+msgstr ""
+
+#: inc/common/eduvalt-widgets.php:32
+#, php-format
+msgid "Footer Column %1$s"
+msgstr ""
+
+#: inc/common/eduvalt-widgets.php:42
+msgid "Product Sidebar"
+msgstr ""
+
+#: inc/common/eduvalt-widgets.php:52
+msgid "Event Sidebar"
+msgstr ""
+
+#: inc/kirki-customizer.php:21
+msgid "Eduvalt Customizer"
+msgstr ""
+
+#: inc/kirki-customizer.php:28
+msgid "Eduvalt Default Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:36
+msgid "Header Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:44
+msgid "Header Topbar Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:52
+msgid "Header Info Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:60
+msgid "Mobile Menu Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:68
+msgid "Breadcrumb Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:76
+msgid "Blog Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:84
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/kirki-customizer.php:92
+msgid "Color Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:100
+msgid "404 Page"
+msgstr ""
+
+#: inc/kirki-customizer.php:108
+msgid "Typography Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:116
+msgid "Slug Settings"
+msgstr ""
+
+#: inc/kirki-customizer.php:135
+msgid "Preloader ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:140 inc/kirki-customizer.php:153
+#: inc/kirki-customizer.php:166 inc/kirki-customizer.php:190
+#: inc/kirki-customizer.php:259 inc/kirki-customizer.php:321
+#: inc/kirki-customizer.php:643 inc/kirki-customizer.php:663
+#: inc/kirki-customizer.php:676 inc/kirki-customizer.php:689
+#: inc/kirki-customizer.php:730 inc/kirki-customizer.php:792
+#: inc/kirki-customizer.php:874 inc/kirki-customizer.php:887
+#: inc/kirki-customizer.php:964 inc/kirki-customizer.php:1077
+#: inc/kirki-customizer.php:1090 inc/kirki-customizer.php:1112
+#: inc/kirki-customizer.php:1125 inc/kirki-customizer.php:1138
+#: inc/kirki-customizer.php:1151 inc/kirki-customizer.php:1164
+#: inc/kirki-customizer.php:1177 inc/kirki-customizer.php:1286
+msgid "Enable"
+msgstr ""
+
+#: inc/kirki-customizer.php:141 inc/kirki-customizer.php:154
+#: inc/kirki-customizer.php:167 inc/kirki-customizer.php:191
+#: inc/kirki-customizer.php:260 inc/kirki-customizer.php:322
+#: inc/kirki-customizer.php:644 inc/kirki-customizer.php:664
+#: inc/kirki-customizer.php:677 inc/kirki-customizer.php:690
+#: inc/kirki-customizer.php:731 inc/kirki-customizer.php:793
+#: inc/kirki-customizer.php:875 inc/kirki-customizer.php:888
+#: inc/kirki-customizer.php:965 inc/kirki-customizer.php:1078
+#: inc/kirki-customizer.php:1091 inc/kirki-customizer.php:1113
+#: inc/kirki-customizer.php:1126 inc/kirki-customizer.php:1139
+#: inc/kirki-customizer.php:1152 inc/kirki-customizer.php:1165
+#: inc/kirki-customizer.php:1178 inc/kirki-customizer.php:1287
+msgid "Disable"
+msgstr ""
+
+#: inc/kirki-customizer.php:148
+msgid "Back to Top ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:161
+msgid "Cursor Effect ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:185
+msgid "Show Sticky Header"
+msgstr ""
+
+#: inc/kirki-customizer.php:198
+msgid "Select Header Style"
+msgstr ""
+
+#: inc/kirki-customizer.php:200 inc/kirki-customizer.php:1223
+#: inc/kirki-customizer.php:1248
+msgid "Select an option..."
+msgstr ""
+
+#: inc/kirki-customizer.php:214
+msgid "Header Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:215 inc/kirki-customizer.php:224
+msgid "Upload Your Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:223
+msgid "Header Secondary Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:232
+msgid "Logo Size"
+msgstr ""
+
+#: inc/kirki-customizer.php:233
+msgid "Adjust your logo size with px"
+msgstr ""
+
+#: inc/kirki-customizer.php:254
+msgid "Show Header Top"
+msgstr ""
+
+#: inc/kirki-customizer.php:274
+msgid "Enter Location Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:289 template-parts/header/header-1.php:73
+msgid "463 7th Ave, NY 10018, USA"
+msgstr ""
+
+#: inc/kirki-customizer.php:295
+msgid "Enter your Email"
+msgstr ""
+
+#: inc/kirki-customizer.php:310 template-parts/header/header-1.php:80
+msgid "info@gmail.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:316
+msgid "Show Header Social"
+msgstr ""
+
+#: inc/kirki-customizer.php:341
+msgid "Enter Social Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:361 inc/template-helper.php:151
+msgid "Follow Us On :"
+msgstr ""
+
+#: inc/kirki-customizer.php:367
+msgid "Enter Facebook URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:387 inc/kirki-customizer.php:413
+#: inc/kirki-customizer.php:439 inc/kirki-customizer.php:465
+#: inc/kirki-customizer.php:491 inc/kirki-customizer.php:517
+#: inc/kirki-customizer.php:543 inc/kirki-customizer.php:781
+#: inc/kirki-customizer.php:843 inc/kirki-customizer.php:921
+#: inc/kirki-customizer.php:953 inc/kirki-customizer.php:975
+#: inc/kirki-customizer.php:991 inc/kirki-customizer.php:1007
+#: inc/kirki-customizer.php:1023 inc/kirki-customizer.php:1039
+#: woocommerce/myaccount/orders.php:49
+msgid "#"
+msgstr ""
+
+#: inc/kirki-customizer.php:393
+msgid "Enter Instagram URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:419
+msgid "Enter Twitter URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:445 inc/kirki-customizer.php:471
+msgid "Enter Whatsapp URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:497
+msgid "Enter Linkedin URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:523
+msgid "Enter Youtube URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:549
+msgid "Enter TikTok URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:575
+msgid "Enter Dribbble URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:601
+msgid "Enter Behance URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:638
+msgid "Show Header Categories"
+msgstr ""
+
+#: inc/kirki-customizer.php:658
+msgid "Show Header Search"
+msgstr ""
+
+#: inc/kirki-customizer.php:671
+msgid "Show Header Right"
+msgstr ""
+
+#: inc/kirki-customizer.php:684
+msgid "Show Header Phone"
+msgstr ""
+
+#: inc/kirki-customizer.php:704
+msgid "Enter Phone Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:719 template-parts/header/header-3.php:26
+msgid "993-00-67777"
+msgstr ""
+
+#: inc/kirki-customizer.php:725
+msgid "Show Header Button"
+msgstr ""
+
+#: inc/kirki-customizer.php:745 inc/kirki-customizer.php:807
+#: inc/kirki-customizer.php:895
+msgid "Enter Button Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:760 template-parts/header/header-1.php:38
+msgid "Sign Up"
+msgstr ""
+
+#: inc/kirki-customizer.php:766 inc/kirki-customizer.php:828
+#: inc/kirki-customizer.php:911
+msgid "Enter Button URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:787
+msgid "Show Header Button Two"
+msgstr ""
+
+#: inc/kirki-customizer.php:822 inc/kirki-customizer.php:937
+#: template-parts/header/header-1.php:42 template-parts/header/header-1.php:50
+#: template-parts/header/header-2.php:28 template-parts/header/header-2.php:37
+#: template-parts/header/header-3.php:35 template-parts/header/header-3.php:44
+msgid "Try For Free"
+msgstr ""
+
+#: inc/kirki-customizer.php:860
+msgid "Mobile Menu Logo Dark"
+msgstr ""
+
+#: inc/kirki-customizer.php:861
+msgid "Upload Your Logo."
+msgstr ""
+
+#: inc/kirki-customizer.php:869
+msgid "Show Mobile Menu Search"
+msgstr ""
+
+#: inc/kirki-customizer.php:882
+msgid "Show Mobile Menu Buttons"
+msgstr ""
+
+#: inc/kirki-customizer.php:905
+msgid "Log in"
+msgstr ""
+
+#: inc/kirki-customizer.php:927
+msgid "Enter Button Text 02"
+msgstr ""
+
+#: inc/kirki-customizer.php:943
+msgid "Enter Button URL 02"
+msgstr ""
+
+#: inc/kirki-customizer.php:959
+msgid "Show Mobile Menu Social"
+msgstr ""
+
+#: inc/kirki-customizer.php:973
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:989
+msgid "Twitter URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1005
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1021
+msgid "Linkedin URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1037
+msgid "Telegram URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1063
+msgid "Breadcrumb Background Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:1064
+msgid "Upload Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:1072
+msgid "Breadcrumb Hide by Default"
+msgstr ""
+
+#: inc/kirki-customizer.php:1085
+msgid "Breadcrumb Nav Hide"
+msgstr ""
+
+#: inc/kirki-customizer.php:1107
+msgid "Blog Button ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:1120
+msgid "Blog Category Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:1133
+msgid "Blog Author Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:1146
+msgid "Blog Date Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:1159
+msgid "Blog Comments Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:1172
+msgid "Show Blog Share"
+msgstr ""
+
+#: inc/kirki-customizer.php:1185
+msgid "Blog Button text"
+msgstr ""
+
+#: inc/kirki-customizer.php:1187 template-parts/blog/blog-btn.php:11
+msgid "Continue Reading"
+msgstr ""
+
+#: inc/kirki-customizer.php:1194
+msgid "Blog Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:1203
+msgid "Blog Details Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:1205
+msgid "Blog Details"
+msgstr ""
+
+#: inc/kirki-customizer.php:1220
+msgid "Choose Footer Style"
+msgstr ""
+
+#: inc/kirki-customizer.php:1235
+msgid "Footer BG Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1236
+msgid "This is a Footer bg color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1245
+msgid "Widget Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:1252
+msgid "Widget Number 4"
+msgstr ""
+
+#: inc/kirki-customizer.php:1253
+msgid "Widget Number 3"
+msgstr ""
+
+#: inc/kirki-customizer.php:1254
+msgid "Widget Number 2"
+msgstr ""
+
+#: inc/kirki-customizer.php:1255
+msgid "Widget Number 1"
+msgstr ""
+
+#: inc/kirki-customizer.php:1262
+msgid "Copyright BG Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1263
+msgid "Copyright bg color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1272
+msgid "CopyRight"
+msgstr ""
+
+#: inc/kirki-customizer.php:1281
+msgid "Show Copyright Menu"
+msgstr ""
+
+#: inc/kirki-customizer.php:1295
+msgid "Copyright Menu"
+msgstr ""
+
+#: inc/kirki-customizer.php:1309 template-parts/footer/footer-1.php:29
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/kirki-customizer.php:1313 template-parts/footer/footer-1.php:33
+msgid "Terms & Conditions"
+msgstr ""
+
+#: inc/kirki-customizer.php:1320
+msgid "Item Name"
+msgstr ""
+
+#: inc/kirki-customizer.php:1321
+msgid "Enter your menu item name"
+msgstr ""
+
+#: inc/kirki-customizer.php:1326
+msgid "Link URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1327
+msgid "Enter your menu item link"
+msgstr ""
+
+#: inc/kirki-customizer.php:1344
+msgid "Primary Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1345
+msgid "This is a Primary color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1355
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1356
+msgid "This is a Secondary color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1366
+msgid "Title Border Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1367
+msgid "This is a Yellow color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1377
+msgid "Sub Title Background Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1378
+msgid "This is a gray color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1395
+msgid "404 Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:1404
+msgid "Not Found Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:1413
+msgid "404 Link Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:1415
+msgid "Back To Home"
+msgstr ""
+
+#: inc/kirki-customizer.php:1431
+msgid "Body Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:1453
+msgid "Heading Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1507
+msgid "Event Slug"
+msgstr ""
+
+#: inc/kirki-customizer.php:1509
+msgid "ourevent"
+msgstr ""
+
+#: inc/kirki-customizer.php:1516
+msgid "Portfolio Slug"
+msgstr ""
+
+#: inc/kirki-customizer.php:1518
+msgid "ourportfolio"
+msgstr ""
+
+#: inc/template-functions.php:42
+msgid "Tags :"
+msgstr ""
+
+#: inc/template-functions.php:93
+msgid "Image Alt Text"
+msgstr ""
+
+#: inc/template-functions.php:162 learnpress/single-course/meta-primary.php:64
+#: learnpress/single-course/sidebar/user-time.php:42
+msgid "Lifetime"
+msgstr ""
+
+#: inc/template-functions.php:165
+msgid "Estimated Seat"
+msgstr ""
+
+#: inc/template-functions.php:176
+msgid "Unlimited"
+msgstr ""
+
+#: inc/template-functions.php:183 tutor/course-filter/filters.php:83
+#: tutor/single/course/course-entry-box.php:57
+msgid "Level"
+msgstr ""
+
+#: inc/template-functions.php:188
+msgid "Enrolled"
+msgstr ""
+
+#: inc/template-functions.php:192 learnpress/single-course/meta-primary.php:68
+msgid " Student"
+msgstr ""
+
+#: inc/template-functions.php:192 learnpress/single-course/meta-primary.php:68
+msgid " Students"
+msgstr ""
+
+#: inc/template-functions.php:197 learnpress/single-course/meta/category.php:15
+#: tutor/course-filter/filters.php:55
+msgid "Category"
+msgstr ""
+
+#: inc/template-functions.php:201 learnpress/single-course/meta-primary.php:30
+#: learnpress/single-course/meta/category.php:19
+#: tutor/single/course/lead-info.php:79
+msgid "Uncategorized"
+msgstr ""
+
+#: inc/template-helper.php:55 tutor/single/course/course-entry-box.php:37
+msgid "English"
+msgstr ""
+
+#: inc/template-helper.php:85
+msgid "IND"
+msgstr ""
+
+#: inc/template-helper.php:86
+msgid "SPA"
+msgstr ""
+
+#: inc/template-helper.php:87
+msgid "GRE"
+msgstr ""
+
+#: inc/template-helper.php:88
+msgid "CIN"
+msgstr ""
+
+#: inc/template-helper.php:109 inc/template-helper.php:113
+#: inc/template-helper.php:126 inc/template-helper.php:140
+msgid "Logo"
+msgstr ""
+
+#: inc/template-helper.php:467 inc/template-helper.php:469
+#: template-parts/header/header-1.php:120
+msgid "Categories"
+msgstr ""
+
+#: inc/woocommerce/eduvalt-woocommerce.php:119
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: inc/woocommerce/eduvalt-woocommerce.php:119
+msgid "out of 5"
+msgstr ""
+
+#: learnpress/content-course.php:54 tutor/single/quiz-bkp/top.php:74
+msgid "Minute"
+msgstr ""
+
+#: learnpress/content-course.php:55 tutor/single/quiz-bkp/top.php:75
+msgid "Hour"
+msgstr ""
+
+#: learnpress/content-course.php:56 tutor/single/quiz-bkp/top.php:76
+msgid "Day"
+msgstr ""
+
+#: learnpress/content-course.php:57 tutor/single/quiz-bkp/top.php:77
+msgid "Week"
+msgstr ""
+
+#: learnpress/courses-top-bar.php:23
+msgid "Search courses..."
+msgstr ""
+
+#: learnpress/courses-top-bar.php:33
+#, php-format
+msgid "Switch to %s"
+msgstr ""
+
+#: learnpress/single-course/buttons/continue.php:19
+msgid "Continue"
+msgstr ""
+
+#: learnpress/single-course/buttons/enroll.php:28
+msgid "Start Now"
+msgstr ""
+
+#: learnpress/single-course/buttons/finish.php:15
+#: learnpress/single-course/buttons/finish.php:16
+msgid "Finish course"
+msgstr ""
+
+#: learnpress/single-course/buttons/purchase.php:33
+msgid "Buy Now"
+msgstr ""
+
+#: learnpress/single-course/buttons/retry.php:25
+msgid "Do you want to retake the course"
+msgstr ""
+
+#: learnpress/single-course/buttons/retry.php:40
+msgid "Retake course"
+msgstr ""
+
+#: learnpress/single-course/content-item/nav.php:30
+msgid "Prev"
+msgstr ""
+
+#: learnpress/single-course/content-item/nav.php:39
+#: tutor/single/common/footer.php:40
+#: tutor/single/next-previous-pagination.php:23
+#: woocommerce/myaccount/orders.php:93
+msgid "Next"
+msgstr ""
+
+#: learnpress/single-course/content-item/popup-header.php:34
+#, php-format
+msgid "<span class=\"items-completed\">%1$s</span> of %2$d items"
+msgstr ""
+
+#: learnpress/single-course/content-item/popup-sidebar.php:15
+msgid "Search for course content"
+msgstr ""
+
+#: learnpress/single-course/content-protected.php:23
+#, php-format
+msgid ""
+"This content is protected, please <a class=\\\"lp-link-login\\\" href=\\"
+"\"%s\\\">login</a> and enroll in the course to view this content!"
+msgstr ""
+
+#: learnpress/single-course/featured-review.php:18
+msgid "Featured Review"
+msgstr ""
+
+#: learnpress/single-course/graduation.php:13
+msgid "un-graduated"
+msgstr ""
+
+#: learnpress/single-course/instructor.php:33
+msgid "About the Instructor"
+msgstr ""
+
+#: learnpress/single-course/loop-section.php:47
+msgid "Untitled"
+msgstr ""
+
+#: learnpress/single-course/loop-section.php:67
+#, php-format
+msgid "Section progress %s%%"
+msgstr ""
+
+#: learnpress/single-course/loop-section.php:79
+msgid "No items in this section"
+msgstr ""
+
+#: learnpress/single-course/meta-primary.php:60
+msgid " Lesson"
+msgstr ""
+
+#: learnpress/single-course/meta-primary.php:60
+msgid " Lessons"
+msgstr ""
+
+#: learnpress/single-course/meta/duration.php:15
+msgid "Lifetime access"
+msgstr ""
+
+#: learnpress/single-course/meta/instructor.php:30
+msgid "Instructor"
+msgstr ""
+
+#: learnpress/single-course/section/item-meta.php:32
+msgid "Preview"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:25
+msgid "Lessons completed:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:37
+msgid "Quizzes finished:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:39
+#, php-format
+msgid "Failed %1$d, Passed %2$d"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:39
+#, php-format
+msgid "%1$d/%2$d"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:47
+msgid "Course progress:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-progress.php:63
+#, php-format
+msgid "Passing condition: %s%%"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-time.php:30
+msgid "You started on:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-time.php:36
+msgid "Course will end:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-time.php:41
+msgid "Duration:"
+msgstr ""
+
+#: learnpress/single-course/sidebar/user-time.php:47
+msgid "You finished on:"
+msgstr ""
+
+#: learnpress/single-course/tabs/curriculum-v2.php:39
+#: learnpress/single-course/tabs/curriculum.php:56
+msgid "The curriculum is empty"
+msgstr ""
+
+#: learnpress/single-course/tabs/curriculum-v2.php:47
+msgid "Show more Sections"
+msgstr ""
+
+#: learnpress/single-course/tabs/tabs.php:31
+msgid "You finished this course. This course has been blocked"
+msgstr ""
+
+#: learnpress/single-course/tabs/tabs.php:36
+msgid "This course has been blocked for expiration"
+msgstr ""
+
+#: search.php:25
+msgid "Search Results For:"
+msgstr ""
+
+#: single.php:39
+msgid "Prev Post"
+msgstr ""
+
+#: single.php:51
+msgid "Next Post"
+msgstr ""
+
+#: template-parts/content-audio.php:36 template-parts/content-gallery.php:37
+#: template-parts/content-image.php:34 template-parts/content-page.php:5
+#: template-parts/content-search.php:34 template-parts/content-video.php:39
+#: template-parts/content.php:34
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-audio.php:54 template-parts/content-gallery.php:55
+#: template-parts/content-image.php:52 template-parts/content-search.php:52
+#: template-parts/content-video.php:57 template-parts/content.php:52
+msgid "Social Share :"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#: template-parts/content-none.php:24
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:43
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:9
+msgid "Page"
+msgstr ""
+
+#: template-parts/header/header-1.php:48 template-parts/header/header-2.php:24
+#: template-parts/header/header-2.php:35 template-parts/header/header-3.php:31
+#: template-parts/header/header-3.php:42
+msgid "Login"
+msgstr ""
+
+#: template-parts/header/header-1.php:134 template-parts/header/header-2.php:83
+msgid "Search For Course . . ."
+msgstr ""
+
+#: template-parts/header/header-1.php:164
+#: template-parts/header/header-1.php:219
+#: template-parts/header/header-2.php:125
+#: template-parts/header/header-2.php:181
+#: template-parts/header/header-3.php:135
+#: template-parts/header/header-3.php:191
+msgid "Logout"
+msgstr ""
+
+#: template-parts/header/header-1.php:185
+#: template-parts/header/header-2.php:147
+#: template-parts/header/header-3.php:157
+msgid "Search here..."
+msgstr ""
+
+#: template-parts/header/header-1.php:214
+#: template-parts/header/header-2.php:120
+#: template-parts/header/header-2.php:176
+#: template-parts/header/header-3.php:130
+#: template-parts/header/header-3.php:186
+msgid "Profile"
+msgstr ""
+
+#: template-parts/header/header-2.php:82 tutor/course-filter/filters.php:38
+#: woocommerce/product-searchform.php:29
+msgid "Search"
+msgstr ""
+
+#: template-parts/header/header-3.php:84
+msgid "Browse Categories"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:54
+msgid "Time:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:62 tutor/dashboard/assignments.php:116
+msgid "Details"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:72
+#: tribe-events/modules/meta/details.php:97
+msgid "Start:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:77
+#: tribe-events/modules/meta/details.php:105
+msgid "End:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:87
+#: tribe-events/modules/meta/details.php:118
+msgid "Date:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:148
+msgid "Cost:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:172
+#, php-format
+msgid "%s Tags:"
+msgstr ""
+
+#: tribe-events/modules/meta/organizer.php:44
+#: tribe-events/modules/meta/venue.php:42
+msgid "Phone:"
+msgstr ""
+
+#: tribe-events/modules/meta/organizer.php:55
+msgid "Email:"
+msgstr ""
+
+#: tribe-events/single-event.php:107 tribe-events/single-event.php:152
+#, php-format
+msgid "%s Navigation"
+msgstr ""
+
+#: tutor/course-filter/course-archive-filter-bar.php:26
+msgid "Release Date (newest first)"
+msgstr ""
+
+#: tutor/course-filter/course-archive-filter-bar.php:29
+msgid "Release Date (oldest first)"
+msgstr ""
+
+#: tutor/course-filter/course-archive-filter-bar.php:32
+msgid "Course Title (a-z)"
+msgstr ""
+
+#: tutor/course-filter/course-archive-filter-bar.php:35
+msgid "Course Title (z-a)"
+msgstr ""
+
+#: tutor/course-filter/filters.php:15 tutor/dashboard/my-courses.php:162
+#: tutor/loop/course-in-cart.php:20 tutor/loop/course-price-woocommerce.php:104
+#: tutor/loop/course-price.php:34 tutor/single/course/course-entry-box.php:220
+#: tutor/single/course/wc-price-html.php:20
+msgid "Free"
+msgstr ""
+
+#: tutor/course-filter/filters.php:16
+msgid "Paid"
+msgstr ""
+
+#: tutor/course-filter/filters.php:69
+msgid "Tag"
+msgstr ""
+
+#: tutor/course-filter/filters.php:123 woocommerce/cart/cart.php:34
+#: woocommerce/cart/cart.php:85
+msgid "Price"
+msgstr ""
+
+#: tutor/course-filter/filters.php:144
+msgid "Clear All Filters"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:73
+msgid "Create Announcement"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:76
+msgid "Notify all students of your course"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:82
+msgid "Add New Announcement"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:94 tutor/dashboard/assignments.php:43
+#: tutor/dashboard/elements/filters.php:30
+msgid "All"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:102
+#: tutor/dashboard/announcements/create.php:41
+#: tutor/dashboard/announcements/update.php:42
+#: tutor/dashboard/assignments.php:51 tutor/dashboard/elements/filters.php:39
+msgid "No course found"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:108 tutor/dashboard/assignments.php:57
+#: tutor/dashboard/elements/filters.php:44
+msgid "Sort By"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:110 tutor/dashboard/assignments.php:59
+#: tutor/dashboard/elements/filters.php:46
+msgid "ASC"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:111 tutor/dashboard/assignments.php:60
+#: tutor/dashboard/elements/filters.php:47
+msgid "DESC"
+msgstr ""
+
+#: tutor/dashboard/announcements.php:116
+msgid "Date"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:18
+msgid "Create New Announcement"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:31
+#: tutor/dashboard/announcements/update.php:32
+msgid "Select Course"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:47
+#: tutor/dashboard/announcements/update.php:48
+msgid "Announcement Title"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:49
+#: tutor/dashboard/announcements/update.php:50
+msgid "Announcement title"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:53
+#: tutor/dashboard/announcements/update.php:54
+msgid "Summary"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:55
+#: tutor/dashboard/announcements/update.php:56
+msgid "Summary..."
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:64
+#: tutor/dashboard/my-courses.php:56 tutor/dashboard/my-courses.php:197
+msgid "Publish"
+msgstr ""
+
+#: tutor/dashboard/announcements/create.php:65
+#: tutor/dashboard/announcements/details.php:41
+#: tutor/dashboard/announcements/update.php:64
+#: tutor/dashboard/my-courses.php:295
+msgid "Cancel"
+msgstr ""
+
+#: tutor/dashboard/announcements/details.php:31
+#: tutor/dashboard/assignments.php:101 tutor/public-profile.php:129
+msgid "Course"
+msgstr ""
+
+#: tutor/dashboard/announcements/details.php:35
+msgid "Publish Date"
+msgstr ""
+
+#: tutor/dashboard/announcements/details.php:44
+#: tutor/dashboard/my-courses.php:266
+msgid "Delete"
+msgstr ""
+
+#: tutor/dashboard/announcements/details.php:45
+msgid "Edit"
+msgstr ""
+
+#: tutor/dashboard/announcements/update.php:18
+msgid "Update Announcement"
+msgstr ""
+
+#: tutor/dashboard/assignments.php:34
+msgid "Assignment"
+msgstr ""
+
+#: tutor/dashboard/assignments.php:65 tutor/dashboard/elements/filters.php:51
+msgid "Create Date"
+msgstr ""
+
+#: tutor/dashboard/assignments.php:77
+msgid "Assignment Name"
+msgstr ""
+
+#: tutor/dashboard/assignments.php:80
+msgid "Total Marks"
+msgstr ""
+
+#: tutor/dashboard/assignments.php:83
+msgid "Total Submit"
+msgstr ""
+
+#: tutor/dashboard/enrolled-courses.php:21
+msgid "Enrolled Courses"
+msgstr ""
+
+#: tutor/dashboard/enrolled-courses.php:22
+msgid "Active Courses"
+msgstr ""
+
+#: tutor/dashboard/enrolled-courses.php:23
+msgid "Completed Courses"
+msgstr ""
+
+#: tutor/dashboard/enrolled-courses.php:70
+#: tutor/single/course/enrolled/nav.php:34
+msgid "More"
+msgstr ""
+
+#: tutor/dashboard/instructor/apply_for_instructor.php:22
+msgid "Instructor Application"
+msgstr ""
+
+#: tutor/dashboard/instructor/apply_for_instructor.php:29
+msgid "Do you want to start your career as an instructor?"
+msgstr ""
+
+#: tutor/dashboard/instructor/apply_for_instructor.php:35
+msgid ""
+"Tell us your qualifications, show us your passion, and begin teaching with "
+"us!"
+msgstr ""
+
+#: tutor/dashboard/instructor/apply_for_instructor.php:41
+msgid "Apply Now"
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:28
+msgid ""
+"Your application will be reviewed and the results will be sent to you by "
+"email."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:30
+msgid ""
+"Your application has been accepted. Further necessary details have been sent "
+"to your registered email account."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:32
+msgid "You have been blocked from being an instructor."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:41
+msgid "Instructor Application Received"
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:49
+msgid "Thank you for registering as an instructor! "
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:51
+msgid "Congratulations! You are now registered as an instructor."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:53
+msgid "Unfortunately, your instructor status has been removed."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:62
+msgid ""
+"We've received your application, and we will review it soon. Please hang "
+"tight!"
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:64
+msgid ""
+"Start building your first course today and let your eLearning journey begin."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:66
+msgid "Please contact the site administrator for further information."
+msgstr ""
+
+#: tutor/dashboard/instructor/logged-in.php:73
+msgid "Go to Dashboard"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:20
+#: tutor/dashboard/registration.php:19
+msgid "Oooh! Access Denied"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:21
+#: tutor/dashboard/registration.php:20
+msgid ""
+"You do not have access to this area of the application. Please refer to your "
+"system  administrator."
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:23
+#: tutor/dashboard/registration.php:22
+msgid "Go to Home"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:61
+#: tutor/dashboard/instructor/registration.php:64
+#: tutor/dashboard/registration.php:63 tutor/dashboard/registration.php:66
+msgid "First Name"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:71
+#: tutor/dashboard/instructor/registration.php:74
+#: tutor/dashboard/registration.php:73 tutor/dashboard/registration.php:76
+msgid "Last Name"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:86
+#: tutor/dashboard/instructor/registration.php:89
+#: tutor/dashboard/registration.php:86 tutor/dashboard/registration.php:89
+msgid "User Name"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:96
+#: tutor/dashboard/instructor/registration.php:99
+#: tutor/dashboard/registration.php:96 tutor/dashboard/registration.php:99
+msgid "E-Mail"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:109
+#: tutor/dashboard/instructor/registration.php:112
+#: tutor/dashboard/registration.php:109 tutor/dashboard/registration.php:112
+msgid "Password"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:119
+#: tutor/dashboard/registration.php:119
+msgid "Password confirmation"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:122
+#: tutor/dashboard/registration.php:122
+msgid "Password Confirmation"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:147
+#: tutor/dashboard/registration.php:147
+msgid "By signing up, I agree with the website's"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:147
+#: tutor/dashboard/registration.php:147
+msgid "Terms and Conditions"
+msgstr ""
+
+#: tutor/dashboard/instructor/registration.php:152
+msgid "Register as instructor"
+msgstr ""
+
+#: tutor/dashboard/logged-in.php:16
+msgid "You are already logged in"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:48
+msgid "My Courses"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:61 tutor/single/course/reviews-loop.php:41
+msgid "Pending"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:66
+msgid "Draft"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:105
+msgid "Co-author"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:199 tutor/single/lesson/comment.php:90
+msgid "Submit"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:219
+msgid "Duplicate"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:238
+msgid "Move to Draft"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:257
+msgid "Cancel Submission"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:290
+msgid "Delete This Course?"
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:291
+msgid ""
+"Are you sure you want to delete this course permanently from the site? "
+"Please confirm your choice."
+msgstr ""
+
+#: tutor/dashboard/my-courses.php:298
+msgid "Yes, Delete This"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:20
+msgid "Complete Your Profile"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:22
+msgid "Complete your profile so people can know more about you! Go to Profile"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:22
+msgid "Settings"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:27
+msgid "Set Your"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:40
+msgid "% Complete"
+msgstr ""
+
+#: tutor/dashboard/notifications/profile-completion.php:42
+msgid "You are almost done!"
+msgstr ""
+
+#: tutor/dashboard/question-answer/answers.php:20
+msgid "Answer"
+msgstr ""
+
+#: tutor/dashboard/question-answer/answers.php:39
+#: tutor/dashboard/question-answer/answers.php:73
+#: tutor/single/course/reviews-loop.php:33
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: tutor/dashboard/quiz-attempts.php:31
+msgid "Quiz Attempts"
+msgstr ""
+
+#: tutor/dashboard/registration.php:152
+msgid "Register"
+msgstr ""
+
+#: tutor/dashboard/reviews/edit-review-form.php:22
+#: tutor/single/course/reviews.php:162
+msgid "write a review"
+msgstr ""
+
+#: tutor/dashboard/reviews/edit-review-form.php:25
+msgid "Update Review"
+msgstr ""
+
+#: tutor/dashboard/wishlist.php:24 tutor/single/course/lead-info.php:88
+msgid "Wishlist"
+msgstr ""
+
+#: tutor/global/alert.php:27
+msgid "Please define alert class"
+msgstr ""
+
+#: tutor/global/attachments.php:30
+msgid "Size"
+msgstr ""
+
+#: tutor/global/attachments.php:45
+msgid "No Attachment Found"
+msgstr ""
+
+#: tutor/login.php:39
+msgid "Hi, Welcome back!"
+msgstr ""
+
+#: tutor/loop/course-continue.php:19 tutor/loop/course-continue.php:38
+#: tutor/single/course/course-entry-box.php:132
+#: tutor/single/course/course-entry-box.php:189
+msgid "Start Learning"
+msgstr ""
+
+#: tutor/loop/course-continue.php:35
+#: tutor/single/course/course-entry-box.php:134
+msgid "Continue Learning"
+msgstr ""
+
+#: tutor/loop/course-in-cart.php:18
+#: tutor/single/course/add-to-cart-woocommerce.php:27
+msgid "View Cart"
+msgstr ""
+
+#: tutor/loop/course-price-woocommerce.php:22
+#: tutor/single/course/add-to-cart-woocommerce.php:66
+msgid "Enroll Now"
+msgstr ""
+
+#: tutor/loop/course-price-woocommerce.php:63 tutor/loop/course-price.php:71
+msgid "% Booked"
+msgstr ""
+
+#: tutor/loop/course-price-woocommerce.php:75 tutor/loop/course-price.php:84
+msgid "Fully Booked"
+msgstr ""
+
+#: tutor/loop/enrolled-course-progress.php:23
+#: tutor/single/course/course-entry-box.php:100
+msgid "Complete"
+msgstr ""
+
+#: tutor/permission-denied.php:25 tutor/single/lesson/required-enroll.php:15
+msgid "Permission Denied"
+msgstr ""
+
+#: tutor/permission-denied.php:28
+msgid "You don't have permission to access this page"
+msgstr ""
+
+#: tutor/permission-denied.php:29
+msgid ""
+"Please make sure you are logged in to correct account if the content needs "
+"authorization."
+msgstr ""
+
+#: tutor/public-profile.php:136
+msgid "Students"
+msgstr ""
+
+#: tutor/public-profile.php:136
+msgid "Student"
+msgstr ""
+
+#: tutor/public-profile.php:148
+msgid "Courses Enrolled"
+msgstr ""
+
+#: tutor/public-profile.php:148
+msgid "Course Enrolled"
+msgstr ""
+
+#: tutor/public-profile.php:153
+msgid "Courses Completed"
+msgstr ""
+
+#: tutor/public-profile.php:153
+msgid "Course Completed"
+msgstr ""
+
+#: tutor/public-profile.php:187
+msgid "Biography"
+msgstr ""
+
+#: tutor/single-course.php:220
+msgid "Top Course"
+msgstr ""
+
+#: tutor/single-course.php:221
+msgid "More Courses By"
+msgstr ""
+
+#: tutor/single-course.php:227
+msgid "View All Course"
+msgstr ""
+
+#: tutor/single/common/footer.php:34
+#: tutor/single/next-previous-pagination.php:17
+#: woocommerce/myaccount/orders.php:89
+msgid "Previous"
+msgstr ""
+
+#: tutor/single/common/header.php:53
+msgid "Your Progress:"
+msgstr ""
+
+#: tutor/single/common/header.php:58
+msgid "of "
+msgstr ""
+
+#: tutor/single/course/add-to-cart-edd.php:20
+msgid "Please make sure that your EDD product exists and valid for this course"
+msgstr ""
+
+#: tutor/single/course/add-to-cart-woocommerce.php:38
+msgid "Costs:"
+msgstr ""
+
+#: tutor/single/course/add-to-cart-woocommerce.php:73
+msgid "Please make sure that your product exists and valid for this course"
+msgstr ""
+
+#: tutor/single/course/continue-lesson.php:40
+msgid "Continue to lesson"
+msgstr ""
+
+#: tutor/single/course/course-benefits.php:24
+msgid "What Will You Learn?"
+msgstr ""
+
+#: tutor/single/course/course-content.php:39
+msgid "Show More"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:31
+#: tutor/single/course/course-entry-box.php:32
+msgid "Total Enrolled"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:36
+msgid "Language"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:41
+#: tutor/single/course/course-entry-box.php:42
+msgid "Duration"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:46
+#: tutor/single/course/course-entry-box.php:47
+msgid "Last Updated"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:90
+msgid "Course Progress"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:130
+msgid "Retake This Course"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:154
+msgid "Complete Course"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:170
+msgid "You enrolled in this course on"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:204
+msgid ""
+"This course is full right now. We limit the number of students to create an "
+"optimized and productive group dynamic."
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:230
+msgid "Enroll now"
+msgstr ""
+
+#: tutor/single/course/course-entry-box.php:236
+msgid "Free access this course"
+msgstr ""
+
+#: tutor/single/course/course-requirements.php:25
+msgid "Requirements"
+msgstr ""
+
+#: tutor/single/course/course-target-audience.php:24
+msgid "Audience"
+msgstr ""
+
+#: tutor/single/course/course-topics.php:39
+msgid "Course Curriculum"
+msgstr ""
+
+#: tutor/single/course/course-topics.php:115
+msgid "Expired"
+msgstr ""
+
+#: tutor/single/course/course-topics.php:117
+msgid "Live"
+msgstr ""
+
+#: tutor/single/course/enrolled/announcements.php:34
+#: tutor/single/course/lead-info.php:59
+msgid "By"
+msgstr ""
+
+#: tutor/single/course/enrolled/announcements.php:39
+#: tutor/single/lesson/comments-loop.php:30
+#: tutor/single/lesson/comments-loop.php:63
+msgid " ago"
+msgstr ""
+
+#: tutor/single/course/enrolled/question_and_answer.php:67
+#: tutor/single/course/reviews.php:132 tutor/single/lesson/comment.php:39
+msgid "Load More"
+msgstr ""
+
+#: tutor/single/course/enrolled/question_and_answer.php:114
+msgid "Question & Answer"
+msgstr ""
+
+#: tutor/single/course/instructors.php:21
+msgid "A course by"
+msgstr ""
+
+#: tutor/single/course/lead-info.php:65
+msgid "Categories:"
+msgstr ""
+
+#: tutor/single/course/material-includes.php:24
+msgid "Material Includes"
+msgstr ""
+
+#: tutor/single/course/q_and_a_turned_off.php:17
+msgid "This feature has been disabled by the administrator"
+msgstr ""
+
+#: tutor/single/course/reviews.php:58
+msgid "Student Ratings & Reviews"
+msgstr ""
+
+#: tutor/single/course/reviews.php:64
+msgid "No Review Yet"
+msgstr ""
+
+#: tutor/single/course/reviews.php:77
+msgid "Total "
+msgstr ""
+
+#: tutor/single/course/reviews.php:79
+msgid " Rating"
+msgstr ""
+
+#: tutor/single/course/reviews.php:97 tutor/single/quiz-bkp/top.php:83
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: tutor/single/course/reviews.php:118
+msgid "Write a review"
+msgstr ""
+
+#: tutor/single/course/reviews.php:118
+msgid "Edit review"
+msgstr ""
+
+#: tutor/single/course/reviews.php:167
+#: woocommerce/single-product-reviews.php:81
+msgid "Submit Review"
+msgstr ""
+
+#: tutor/single/course/tags.php:19
+msgid "Resources"
+msgstr ""
+
+#: tutor/single/lesson/comment.php:73
+msgid "Join the conversation"
+msgstr ""
+
+#: tutor/single/lesson/comment.php:84 tutor/single/lesson/comments-loop.php:82
+msgid "Write your comment here…"
+msgstr ""
+
+#: tutor/single/lesson/complete_form.php:29
+msgid "Mark as Complete"
+msgstr ""
+
+#: tutor/single/lesson/content.php:105
+msgid "Overview"
+msgstr ""
+
+#: tutor/single/lesson/content.php:114 tutor/single/lesson/content.php:156
+msgid "Exercise Files"
+msgstr ""
+
+#: tutor/single/lesson/content.php:127
+msgid "Comments"
+msgstr ""
+
+#: tutor/single/lesson/content.php:140
+msgid "About Lesson"
+msgstr ""
+
+#: tutor/single/lesson/lesson_sidebar.php:41
+msgid "Course Content"
+msgstr ""
+
+#: tutor/single/lesson/required-enroll.php:16
+msgid "Please enroll in this course to view course content."
+msgstr ""
+
+#: tutor/single/lesson/required-enroll.php:17
+#, php-format
+msgid "Course name : %s"
+msgstr ""
+
+#: tutor/single/lesson/required-enroll.php:20
+msgid "View Course"
+msgstr ""
+
+#: tutor/single/lesson/sidebar_question_and_answer.php:43
+msgid "No Data Available in this Section"
+msgstr ""
+
+#: tutor/single/lesson/sidebar_question_and_answer.php:45
+msgid "No questions yet"
+msgstr ""
+
+#: tutor/single/lesson/sidebar_question_and_answer.php:48
+msgid "Describe what you're trying to achieve and where you're getting stuck"
+msgstr ""
+
+#: tutor/single/quiz-bkp/body.php:73
+msgid "Finish"
+msgstr ""
+
+#: tutor/single/quiz-bkp/no_course_belongs.php:15
+msgid "No course found for this quiz"
+msgstr ""
+
+#: tutor/single/quiz-bkp/no_course_belongs.php:16
+msgid ""
+"It seems there is no course belongs with this quiz, you can not attempt on "
+"this quiz without a course belongs, please notify to your instructor to fix "
+"this issue."
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/image-answer.php:36
+msgid "Write your answer here"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/image-matching.php:59
+#: tutor/single/quiz-bkp/parts/matching.php:85
+msgid "Drag your answer"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:22
+msgid "Questions No"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:33 tutor/single/quiz-bkp/top.php:91
+msgid "Total Attempted"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:41
+msgid "No limit"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:45
+msgid "Attempts Allowed"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:71
+msgid "Time remaining: "
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/meta.php:106
+msgid "Reattempt"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/open-ended.php:24
+#: tutor/single/quiz-bkp/parts/short-answer.php:24
+msgid "characters remaining"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/question.php:117
+msgid "Marks : "
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/question.php:184
+msgid "Back"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/question.php:190
+msgid "Submit &amp; Next"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/question.php:190
+#: tutor/single/quiz-bkp/parts/question.php:208
+msgid "Submit Quiz"
+msgstr ""
+
+#: tutor/single/quiz-bkp/parts/question.php:194
+msgid "Skip Question"
+msgstr ""
+
+#: tutor/single/quiz-bkp/previous-attempts.php:58
+#: tutor/single/quiz-bkp/top.php:120
+msgid "Start Quiz"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:43
+msgid "Quiz"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:60
+msgid "Questions"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:73
+msgid "Seconds"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:73
+msgid "Second"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:74
+msgid "Minutes"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:75
+msgid "Hours"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:76
+msgid "Days"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:77
+msgid "Weeks"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:81
+msgid "Quiz Time"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:101
+msgid "Passing Grade"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:125
+msgid "Skip Quiz"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:134
+msgid "Do You Want to Skip This Quiz?"
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:135
+msgid "Are you sure you want to skip this quiz? Please confirm your choice."
+msgstr ""
+
+#: tutor/single/quiz-bkp/top.php:137
+msgid "Yes, Skip This"
+msgstr ""
+
+#: woocommerce/cart/cart.php:33 woocommerce/cart/cart.php:65
+msgid "Product"
+msgstr ""
+
+#: woocommerce/cart/cart.php:35 woocommerce/cart/cart.php:91
+#: woocommerce/global/quantity-input.php:32
+msgid "Quantity"
+msgstr ""
+
+#: woocommerce/cart/cart.php:36 woocommerce/cart/cart.php:113
+msgid "Subtotal"
+msgstr ""
+
+#: woocommerce/cart/cart.php:80
+msgid "Available on backorder"
+msgstr ""
+
+#: woocommerce/cart/cart.php:126 woocommerce/cart/mini-cart.php:67
+msgid "Remove this item"
+msgstr ""
+
+#: woocommerce/cart/cart.php:147
+msgid "Coupon:"
+msgstr ""
+
+#: woocommerce/cart/cart.php:147 woocommerce/checkout/form-coupon.php:35
+msgid "Coupon code"
+msgstr ""
+
+#: woocommerce/cart/cart.php:147 woocommerce/checkout/form-coupon.php:39
+msgid "Apply coupon"
+msgstr ""
+
+#: woocommerce/cart/cart.php:152
+msgid "Update cart"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:106
+msgid "No products in the cart."
+msgstr ""
+
+#: woocommerce/cart/proceed-to-checkout-button.php:27
+msgid "Proceed to checkout"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:51
+msgid "Your order"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:27
+msgid "Have a coupon?"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:27
+msgid "Click here to enter your code"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:32
+msgid "If you have a coupon code, please apply it below."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:34
+msgid ""
+"Sorry, it seems that there are no available payment methods for your state. "
+"Please contact us if you require assistance or wish to make alternate "
+"arrangements."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:34
+msgid "Please fill in your details above to see available payment methods."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:43
+#, php-format
+msgid ""
+"Since your browser does not support JavaScript, or it is disabled, please "
+"ensure you click the %1$sUpdate Totals%2$s button before placing your order. "
+"You may be charged more than the amount stated above if you fail to do so."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:45
+msgid "Update totals"
+msgstr ""
+
+#: woocommerce/content-widget-reviews.php:38
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: woocommerce/global/quantity-input.php:32
+#, php-format
+msgid "%s quantity"
+msgstr ""
+
+#: woocommerce/global/quantity-input.php:47
+msgid "Qty"
+msgstr ""
+
+#: woocommerce/loop/result-count.php:28
+msgid "Showing the single result"
+msgstr ""
+
+#: woocommerce/loop/result-count.php:31
+#, php-format
+msgid "Showing all %d result"
+msgstr ""
+
+#: woocommerce/loop/result-count.php:36
+#, php-format
+msgid "Showing <span>%1$d</span>&ndash;%2$d of %3$d result"
+msgstr ""
+
+#: woocommerce/myaccount/orders.php:61
+#, php-format
+msgid "%1$s for %2$s item"
+msgstr ""
+
+#: woocommerce/myaccount/orders.php:100
+msgid "Browse products"
+msgstr ""
+
+#: woocommerce/myaccount/orders.php:101
+msgid "No order has been made yet."
+msgstr ""
+
+#: woocommerce/product-searchform.php:25
+msgid "Search for:"
+msgstr ""
+
+#: woocommerce/product-searchform.php:27
+msgid "Search products&hellip;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:34
+#, php-format
+msgid "%1$s review for %2$s"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:64
+msgid "There are no reviews yet."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:75
+msgid "Add a review"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:75
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:89
+msgid "Name"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:95
+msgid "Email"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:120
+#, php-format
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:124
+msgid "Your rating"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:125
+msgid "Rate&hellip;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:126
+msgid "Perfect"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:127
+msgid "Good"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:128
+msgid "Average"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:129
+msgid "Not that bad"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:130
+msgid "Very poor"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:134
+msgid "Your review"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:141
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variable.php:32
+msgid "This product is currently out of stock and unavailable."
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variable.php:48
+msgid "Clear"
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variation.php:22
+msgid ""
+"Sorry, this product is unavailable. Please choose a different combination."
+msgstr ""
+
+#: woocommerce/single-product/meta.php:31
+msgid "SKU :"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:31
+msgid "N/A"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:35
+msgid "Category :"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:37
+msgid "Tag :"
+msgstr ""
+
+#: woocommerce/single-product/product-image.php:55
+msgid "Awaiting product image"
+msgstr ""
+
+#: woocommerce/single-product/related.php:25
+msgid "Related products"
+msgstr ""
+
+#: woocommerce/single-product/sale-flash.php:27
+msgid "Sale!"
+msgstr ""
+
+#: woocommerce/single-product/tabs/additional-information.php:22
+msgid "Additional information"
+msgstr ""
+
+#: woocommerce/single-product/tabs/description.php:22
+msgid "Description"
+msgstr ""
